@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    background: #080706;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+canvas {
+    width: 100%;
+    max-width: 600px;
+    height: 100vh;
+}
